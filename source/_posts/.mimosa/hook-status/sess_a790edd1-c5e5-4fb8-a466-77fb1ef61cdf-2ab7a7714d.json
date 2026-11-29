@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-11-02T11:52:49.689Z",
+  "sessionId": "sess_a790edd1-c5e5-4fb8-a466-77fb1ef61cdf",
+  "event": "PostToolUse",
+  "toolName": "Edit",
+  "file": "2026-11-02-gradpilot-m1-m6.md",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 10,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}
